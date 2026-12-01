@@ -476,5 +476,15 @@
 "duracionSeg": 5633,
 "fcMedia": 186,
 "descripcion": "🏅 Competencia híbrida (carrera + estaciones de fuerza)\n1:33:53 de esfuerzo total"
+},
+{
+"fecha": "2026-11-30",
+"hora": "17:39",
+"tipo": "Bici / Cardio",
+"titulo": "Entrenamiento en cinta",
+"duracionSeg": 1803,
+"distanciaKm": 1.19,
+"fcMedia": 107,
+"descripcion": "Caminata suave en cinta: 1.2 km en 30 min"
 }
 ]
