@@ -12,12 +12,21 @@
 "fecha": "2026-12-01",
 "hora": "19:20",
 "tipo": "Rodaje",
-"titulo": "Guacarí - Trote Z2 30' continuo",
+"titulo": "Trote Z2 30' continuo",
 "duracionSeg": 2407,
 "distanciaKm": 5.07,
 "fcMedia": 147,
 "desnivel": 22,
 "descripcion": "Calentamiento: 5 min suave\n30 min continuos a 7:43/km\nEnfriamiento: 5 min",
 "ruta": "M93.5 93.1 L96.9 70.8 L62.0 63.4 L60.0 56.2 L57.9 54.1 L54.7 52.2 L40.8 46.7 L37.7 44.9 L37.4 34.9 L36.6 32.9 L24.6 27.3 L12.5 16.7 L3.1 6.9 L11.7 16.0 L24.7 27.6 L36.5 33.0 L37.3 34.6 L37.5 44.7 L41.5 46.8 L54.0 51.8 L59.4 55.4 L60.5 57.8 L61.8 63.1 L65.9 64.2 L66.5 69.1 L65.2 78.3"
+},
+{
+"fecha": "2026-12-01",
+"hora": "20:43",
+"tipo": "Core / Movilidad",
+"titulo": "Entrenamiento de abdomen A - Rec",
+"duracionSeg": 1192,
+"fcMedia": 85,
+"descripcion": "Crunch en polea: 3 × 12 · 54.5→60 kg\nElevaciones de piernas colgado: 3 series (10 reps)\nCardio: 3 series"
 }
 ]
