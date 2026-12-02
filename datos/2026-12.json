@@ -1,1 +1,23 @@
-[]
+[
+{
+"fecha": "2026-12-01",
+"hora": "17:49",
+"tipo": "Fuerza",
+"titulo": "Entrenamiento de empuje",
+"duracionSeg": 3825,
+"fcMedia": 92,
+"descripcion": "Press de banca: 4 × 8/8/8/5 · 60→100 kg\nPress de hombro con mancuernas: 3 × 10/10/8 · 17.5→20 kg\nPress inclinado con mancuernas: 3 × 10/10/8 · 40→80 kg\nCruce de poleas: 3 × 12/12/10 · 20→30 kg\nExtensión de tríceps en polea: 3 × 12 · 27 kg\nElevaciones laterales con mancuernas: 3 × 15 · 8 kg"
+},
+{
+"fecha": "2026-12-01",
+"hora": "19:20",
+"tipo": "Rodaje",
+"titulo": "Guacarí - Trote Z2 30' continuo",
+"duracionSeg": 2407,
+"distanciaKm": 5.07,
+"fcMedia": 147,
+"desnivel": 22,
+"descripcion": "Calentamiento: 5 min suave\n30 min continuos a 7:43/km\nEnfriamiento: 5 min",
+"ruta": "M93.5 93.1 L96.9 70.8 L62.0 63.4 L60.0 56.2 L57.9 54.1 L54.7 52.2 L40.8 46.7 L37.7 44.9 L37.4 34.9 L36.6 32.9 L24.6 27.3 L12.5 16.7 L3.1 6.9 L11.7 16.0 L24.7 27.6 L36.5 33.0 L37.3 34.6 L37.5 44.7 L41.5 46.8 L54.0 51.8 L59.4 55.4 L60.5 57.8 L61.8 63.1 L65.9 64.2 L66.5 69.1 L65.2 78.3"
+}
+]
