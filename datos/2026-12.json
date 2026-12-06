@@ -58,5 +58,17 @@
 "duracionSeg": 1085,
 "fcMedia": 102,
 "descripcion": "Plancha: 3 × 40 s\nCardio: 3 series\nDead bug con peso: 3 × 20 · 7.5 kg"
+},
+{
+"fecha": "2026-12-05",
+"hora": "18:10",
+"tipo": "Carrera",
+"titulo": "Ser Inspiración Buga 5k",
+"duracionSeg": 1685,
+"distanciaKm": 5.03,
+"fcMedia": 179,
+"desnivel": 33,
+"descripcion": "🏅 Carrera 5K: 5.0 km en 28:05 · ritmo medio 5:35/km\nParciales: 6:05 · 6:30 · 5:13 · 5:29 · 4:36\nÚltimo km a 4:36/km",
+"ruta": "M40.8 80.2 L22.7 76.2 L16.6 71.9 L9.5 64.8 L3.3 62.8 L3.0 62.1 L5.0 57.5 L11.8 36.8 L30.7 42.9 L40.1 18.0 L45.2 19.7 L45.5 20.9 L30.6 64.6 L42.5 67.5 L46.9 57.6 L49.2 50.0 L49.9 49.7 L64.5 54.5 L97.0 67.0 L95.1 72.0 L94.0 72.5 L71.4 64.6 L70.3 66.4 L67.9 75.7 L66.6 77.0 L56.9 80.7 L50.9 81.9 L47.0 81.7 L40.3 80.2"
 }
 ]
