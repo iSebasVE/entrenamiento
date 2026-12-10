@@ -108,5 +108,24 @@
   "duracionSeg": 608,
   "fcMedia": 109,
   "descripcion": "Crunch en polea: 3 × 12 · 59.5 kg\nElevaciones de piernas colgado: 3 × 9/10/10"
+ },
+ {
+  "fecha": "2026-12-09",
+  "hora": "17:47",
+  "tipo": "Bici / Cardio",
+  "titulo": "Entrenamiento en cinta",
+  "duracionSeg": 1210,
+  "distanciaKm": 0.73,
+  "fcMedia": 88,
+  "descripcion": "Caminata suave en cinta: 0.7 km en 20 min"
+ },
+ {
+  "fecha": "2026-12-09",
+  "hora": "18:21",
+  "tipo": "Fuerza",
+  "titulo": "Entrenamiento de pierna",
+  "duracionSeg": 3598,
+  "fcMedia": 98,
+  "descripcion": "Curl femoral: 4 × 12 · 44.5→68 kg\nExtensión de cuádriceps: 4 × 12/12/10/10 · 36→49 kg\nHip thrust con barra: 4 × 10 · 40 kg\nAbducción de cadera de pie: 3 × 15 · 44.5 kg\nAducción de pie: 3 × 15"
  }
 ]
