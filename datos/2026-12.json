@@ -127,5 +127,26 @@
   "duracionSeg": 3598,
   "fcMedia": 98,
   "descripcion": "Curl femoral: 4 × 12 · 44.5→68 kg\nExtensión de cuádriceps: 4 × 12/12/10/10 · 36→49 kg\nHip thrust con barra: 4 × 10 · 40 kg\nAbducción de cadera de pie: 3 × 15 · 44.5 kg\nAducción de pie: 3 × 15"
+ },
+ {
+  "fecha": "2026-12-10",
+  "hora": "17:49",
+  "tipo": "Rodaje",
+  "titulo": "Trote Z2 40' continuo",
+  "duracionSeg": 2704,
+  "distanciaKm": 5.7,
+  "fcMedia": 147,
+  "desnivel": 30,
+  "descripcion": "Calentamiento: 5 min suave\n40 min continuos a 7:43/km\nEnfriamiento: 10 min",
+  "ruta": "M37.7 3.0 L37.0 5.1 L39.8 6.1 L35.8 15.9 L35.8 18.6 L44.1 43.5 L64.3 96.9 L56.5 75.1 L44.0 43.5 L38.7 27.2"
+ },
+ {
+  "fecha": "2026-12-10",
+  "hora": "18:54",
+  "tipo": "Core / Movilidad",
+  "titulo": "Entrenamiento de abdomen B - Est",
+  "duracionSeg": 1111,
+  "fcMedia": 103,
+  "descripcion": "Plancha: 3 × 40 s\nCardio: 3 series\nDead bug con peso: 3 × 20 · 7.5 kg"
  }
 ]
