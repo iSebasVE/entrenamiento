@@ -148,5 +148,17 @@
   "duracionSeg": 1111,
   "fcMedia": 103,
   "descripcion": "Plancha: 3 × 40 s\nCardio: 3 series\nDead bug con peso: 3 × 20 · 7.5 kg"
+ },
+ {
+  "fecha": "2026-12-11",
+  "hora": "19:37",
+  "tipo": "Rodaje",
+  "titulo": "Guadalajara de Buga Carrera",
+  "duracionSeg": 4132,
+  "distanciaKm": 6.3,
+  "fcMedia": 118,
+  "desnivel": 51,
+  "descripcion": "Trote suave con tramos caminando: 6.3 km en 69 min",
+  "ruta": "M20.0 82.4 L16.4 81.5 L13.5 79.4 L7.6 73.6 L3.1 72.1 L9.3 53.3 L10.6 53.0 L31.6 60.2 L32.5 60.1 L43.0 30.9 L51.0 15.8 L52.3 16.0 L59.5 19.8 L88.0 31.6 L90.0 33.3 L93.6 40.8 L95.7 48.1 L97.0 56.4 L93.1 67.7 L90.4 77.3 L88.7 77.1 L64.4 66.8 L39.1 58.1 L32.2 75.4 L30.2 84.1 L24.9 83.9 L20.9 82.8"
  }
 ]
