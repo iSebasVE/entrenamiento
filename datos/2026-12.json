@@ -178,5 +178,17 @@
   "duracionSeg": 1247,
   "fcMedia": 101,
   "descripcion": "Cardio: 3 series\nPlancha lateral: 3 × 35 s por lado\nHiperextensiones: 3 × 12 · 25 kg"
+ },
+ {
+  "fecha": "2026-12-14",
+  "hora": "07:31",
+  "tipo": "Series",
+  "titulo": "Cumpleaños 23 - 23x400 progresivos",
+  "duracionSeg": 5106,
+  "distanciaKm": 11.73,
+  "fcMedia": 158,
+  "desnivel": 75,
+  "descripcion": "Calentamiento: 12 min suaves\n23 × 400 m progresivos, de 6:12/km a 4:42/km, con 45 s de recuperación\nVuelta a la calma: 5 min",
+  "ruta": "M74.5 73.6 L77.4 62.7 L79.1 47.8 L79.0 27.0 L77.2 19.6 L71.0 11.5 L57.4 4.3 L52.4 3.0 L42.6 4.0 L36.1 7.0 L31.0 11.8 L26.6 19.9 L23.9 28.7 L20.7 59.8 L20.8 70.6 L22.6 79.3 L27.1 86.9 L31.7 91.7 L47.4 97.0 L59.2 94.9 L65.8 91.8 L72.3 85.6 L74.2 81.2 L76.2 61.3 Z"
  }
 ]
