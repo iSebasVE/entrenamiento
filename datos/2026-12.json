@@ -190,5 +190,23 @@
   "desnivel": 75,
   "descripcion": "Calentamiento: 12 min suaves\n23 × 400 m progresivos, de 6:12/km a 4:42/km, con 45 s de recuperación\nVuelta a la calma: 5 min",
   "ruta": "M74.5 73.6 L77.4 62.7 L79.1 47.8 L79.0 27.0 L77.2 19.6 L71.0 11.5 L57.4 4.3 L52.4 3.0 L42.6 4.0 L36.1 7.0 L31.0 11.8 L26.6 19.9 L23.9 28.7 L20.7 59.8 L20.8 70.6 L22.6 79.3 L27.1 86.9 L31.7 91.7 L47.4 97.0 L59.2 94.9 L65.8 91.8 L72.3 85.6 L74.2 81.2 L76.2 61.3 Z"
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "17:49",
+  "tipo": "Fuerza",
+  "titulo": "Entrenamiento de empuje",
+  "duracionSeg": 3182,
+  "fcMedia": 110,
+  "descripcion": "Press de banca: 4 × 8/8/6/4 · 80→100 kg\nPress de hombro con mancuernas: 3 × 10 · 15→17.5 kg\nCruce de poleas: 3 × 12/12/10 · 30→50 kg\nExtensión de tríceps en polea: 3 × 15/12/12 · 23→32 kg\nElevaciones laterales con mancuernas: 3 × 12 · 5→9 kg"
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "18:45",
+  "tipo": "Core / Movilidad",
+  "titulo": "Entrenamiento de abdomen A - Rec",
+  "duracionSeg": 983,
+  "fcMedia": 102,
+  "descripcion": "Crunch en polea: 3 × 12 · 54 kg\nElevaciones de piernas colgado: 3 × 10\nCardio: 3 series"
  }
 ]
