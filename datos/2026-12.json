@@ -208,5 +208,23 @@
   "duracionSeg": 983,
   "fcMedia": 102,
   "descripcion": "Crunch en polea: 3 × 12 · 54 kg\nElevaciones de piernas colgado: 3 × 10\nCardio: 3 series"
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "18:15",
+  "tipo": "Fuerza",
+  "titulo": "Entrenamiento de pierna - Monopodal",
+  "duracionSeg": 3422,
+  "fcMedia": 111,
+  "descripcion": "Sentadilla búlgara con mancuernas: 3 × 8 · 20→30 kg\nPeso muerto rumano a una pierna: 3 × 8 · 45 kg\nZancadas: 3 × 10 · 20 kg\nPuente de glúteo a una pierna: 3 × 10 · 15 kg\nCurl femoral: 3 × 12 · 59 kg"
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "19:40",
+  "tipo": "Core / Movilidad",
+  "titulo": "Entrenamiento de abdomen B - Est",
+  "duracionSeg": 1098,
+  "fcMedia": 95,
+  "descripcion": "Plancha: 3 × 40 s\nCardio: 3 series\nDead bug con peso: 3 × 20 · 5 kg"
  }
 ]
