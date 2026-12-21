@@ -182,7 +182,7 @@
  {
   "fecha": "2026-12-14",
   "hora": "07:31",
-  "tipo": "Series",
+  "tipo": "Calidad / Series",
   "titulo": "Cumpleaños 23 - 23x400 progresivos",
   "duracionSeg": 5106,
   "distanciaKm": 11.73,
@@ -240,7 +240,7 @@
   "fecha": "2026-12-18",
   "hora": "18:42",
   "tipo": "Rodaje",
-  "titulo": "Social Run Cheers",
+  "titulo": "Social Run Beers",
   "duracionSeg": 1944,
   "distanciaKm": 4.15,
   "fcMedia": 140,
