@@ -266,5 +266,35 @@
   "duracionSeg": 3663,
   "fcMedia": 123,
   "descripcion": "Sentadilla búlgara con mancuernas: 3 × 9/8/8 · 25→35 kg\nPeso muerto rumano a una pierna: 3 × 8 · 45→50 kg\nZancadas: 3 × 10 · 20 kg\nPuente de glúteo a una pierna: 3 × 10 · 15→23 kg\nCurl femoral: 3 × 12 · 54.5→68 kg"
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "18:09",
+  "tipo": "Rodaje",
+  "titulo": "Guacarí - Trote Z2 30' + 6 progresivos",
+  "duracionSeg": 2316,
+  "distanciaKm": 5.05,
+  "fcMedia": 149,
+  "desnivel": 22,
+  "descripcion": "30 min continuos a 7:24/km\n6 progresivos de 20 s con 1 min de recuperación\nVuelta a la calma caminando",
+  "ruta": "M41.9 7.6 L41.0 11.0 L36.9 19.7 L36.7 23.9 L47.8 57.1 L63.3 96.9 L47.9 57.0 L37.0 24.3 L36.9 20.3 L41.0 11.5 L42.1 7.3 L38.3 6.1 L38.8 3.0 L38.3 6.1 L39.8 6.4 L38.3 5.9 L38.8 3.2"
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "18:58",
+  "tipo": "Fuerza",
+  "titulo": "Entrenamiento de empuje",
+  "duracionSeg": 4309,
+  "fcMedia": 119,
+  "descripcion": "Press de banca: 4 × 8/8/7/4 · 80→100 kg\nPress de hombro con mancuernas: 3 × 10/10/8 · 15→20 kg\nPress inclinado con mancuernas: 3 × 10/8/6 · 25→30 kg\nCruce de poleas: 3 × 12\nExtensión de tríceps en polea: 3 × 12 · 32→36 kg\nElevaciones laterales con mancuernas: 3 × 15 · 5 kg"
+ },
+ {
+  "fecha": "2026-12-22",
+  "hora": "20:17",
+  "tipo": "Core / Movilidad",
+  "titulo": "Entrenamiento de abdomen A - Rec",
+  "duracionSeg": 1697,
+  "fcMedia": 105,
+  "descripcion": "Crunch en polea: 3 × 12 · 59 kg\nElevaciones de piernas colgado: 3 × 10\nCardio: 3 series"
  }
 ]
