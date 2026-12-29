@@ -296,5 +296,15 @@
   "duracionSeg": 1697,
   "fcMedia": 105,
   "descripcion": "Crunch en polea: 3 × 12 · 59 kg\nElevaciones de piernas colgado: 3 × 10\nCardio: 3 series"
+ },
+ {
+  "fecha": "2026-12-28",
+  "hora": "17:53",
+  "tipo": "Rodaje",
+  "titulo": "Trote Z2 25' continuo",
+  "duracionSeg": 1810,
+  "distanciaKm": 3.8,
+  "fcMedia": 148,
+  "descripcion": "25 min continuos a 7:32/km\nEnfriamiento: 5 min"
  }
 ]
