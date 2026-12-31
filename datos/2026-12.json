@@ -306,5 +306,23 @@
   "distanciaKm": 3.8,
   "fcMedia": 148,
   "descripcion": "25 min continuos a 7:32/km\nEnfriamiento: 5 min"
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "17:53",
+  "tipo": "Fuerza",
+  "titulo": "Entrenamiento full body",
+  "duracionSeg": 3401,
+  "fcMedia": 107,
+  "descripcion": "Press de banca: 3 × 8/8/4 · 80→100 kg\nDominadas: 3 × 8/8/6 · 77→81.5 kg\nCurl femoral: 3 × 12 · 30→40 kg\nPress de hombro con mancuernas: 3 × 10/10/8 · 15→20 kg\nExtensión de cuádriceps: 3 × 12 · 80→95 kg\nRemo sentado en polea: 3 × 10 · 45 kg"
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "18:54",
+  "tipo": "Core / Movilidad",
+  "titulo": "Entrenamiento de abdomen C - Obl",
+  "duracionSeg": 1253,
+  "fcMedia": 106,
+  "descripcion": "Cardio: 3 series\nPlancha lateral: 3 × 35 s por lado\nHiperextensiones: 3 × 12 · 40 kg"
  }
 ]
